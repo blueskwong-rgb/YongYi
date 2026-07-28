@@ -22,6 +22,7 @@
 │   ├── js/main.js        # 交互 + i18n 词典
 │   └── images/           # WebP 图片、favicon
 ├── docs/                 # 设计规格与实施计划
+├── scripts/
 │   └── check-links.js    # 链接检查工具脚本
 ├── robots.txt            # 允许全站抓取（含 ?hl= 与 /assets/）
 ├── sitemap.xml           # 站点地图（含 hreflang 组）
@@ -54,5 +55,5 @@
 
 ```bash
 # 检查站内链接（需 Node.js）
-node docs/check-links.js
+node scripts/check-links.js
 ```

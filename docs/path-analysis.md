@@ -115,7 +115,7 @@ JS   : assets/js/main.js        ← 同上
 
 **修复：** `products/` 下 13 个 HTML 的 `<base href="/">` 改为 `<base href="/products/">`。
 
-**回归校验：** `node docs/check-links.js` —— 模拟 base 解析 + .htaccess 重写，扫描全站 HTML 相对链接，修复前报 96 个 404，修复后全部通过。改动后部署前应运行一次。
+**回归校验：** `node scripts/check-links.js` —— 模拟 base 解析 + .htaccess 重写，扫描全站 HTML 相对链接，修复前报 96 个 404，修复后全部通过。改动后部署前应运行一次。
 
 ---
 
