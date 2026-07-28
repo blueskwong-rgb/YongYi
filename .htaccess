@@ -7,6 +7,9 @@ RewriteEngine On
 # --- 0. Directory index (ensure subdirectories serve index.html) ---
 DirectoryIndex index.html
 
+# --- 0a. Custom 404 page ---
+ErrorDocument 404 /404.html
+
 # --- 1. Force HTTPS ---
 RewriteCond %{HTTPS} off
 RewriteCond %{HTTP_HOST} !^localhost [NC]
