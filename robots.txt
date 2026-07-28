@@ -1,13 +1,13 @@
 # ============================================================
 # Yongyi Blow Molding — robots.txt (SEO-optimized)
-# Allow: all important indexable pages
-# Block: parameter URLs, thank-you page, assets directory
+# Allow: all indexable pages, ?hl=zh/en/es multilingual pages,
+#        and static assets (/assets/) for Googlebot
+# Block: thank-you page only
 # ============================================================
 
 User-agent: *
 Allow: /
-Disallow: /*?hl=
+Allow: /assets/
 Disallow: /thank-you/
-Disallow: /assets/
 
 Sitemap: https://yy-hz.com/sitemap.xml
