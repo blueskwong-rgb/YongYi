@@ -166,17 +166,6 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/team/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/team/"/>
   </url>
-  <!-- Contact -->
-  <url>
-    <loc>https://yy-hz.com/contact/</loc>
-    <lastmod>2026-07-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/contact/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/contact/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/contact/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/contact/"/>
-  </url>
   <!-- Contact Channels -->
   <url>
     <loc>https://yy-hz.com/contact-us/</loc>

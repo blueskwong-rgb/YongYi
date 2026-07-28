@@ -18,6 +18,9 @@ RewriteRule ^product/$ /products/ [R=301,L]
 RewriteRule ^products/index\.html$ /products/ [R=301,L]
 RewriteRule ^products/index/$ /products/ [R=301,L]
 RewriteRule ^contact-us/index\.html$ /contact-us/ [R=301,L]
+# Legacy contact page superseded by /contact-us/
+RewriteRule ^contact/$ /contact-us/ [R=301,L]
+RewriteRule ^contact/index\.html$ /contact-us/ [R=301,L]
 
 # --- 3. External redirect: .html → clean URL (avoid duplicate content) ---
 RewriteCond %{THE_REQUEST} \s/(.+)\.html[\s?]
@@ -28,7 +31,7 @@ RewriteRule ^(.+)\.html$ /$1/ [R=301,L]
 RewriteRule ^(en|zh|es)/$ /index.html [L]
 # Directory-based pages (use index.html in subdirectories)
 RewriteRule ^(en|zh|es)/products/$ /products/index.html [L]
-RewriteRule ^(en|zh|es)/contact/$ /contact/index.html [L]
+RewriteRule ^(en|zh|es)/contact/$ /contact-us/index.html [L]
 RewriteRule ^(en|zh|es)/contact-us/$ /contact-us/index.html [L]
 RewriteRule ^(en|zh|es)/faq/$ /faq/index.html [L]
 RewriteRule ^(en|zh|es)/thank-you/$ /thank-you/index.html [L]
@@ -47,10 +50,7 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.+)/$ $1.html [L]
 
-# --- 7. Block ?hl= URLs from indexing (X-Robots-Tag header) ---
-RewriteCond %{QUERY_STRING} (^|&)hl=
-RewriteRule ^ - [E=NOINDEX:1]
-Header set X-Robots-Tag "noindex, follow" env=NOINDEX
+# --- 7. (?hl= multilingual URLs are crawlable & indexable; see robots.txt) ---
 
 # ============================================================
 # Performance & Security
