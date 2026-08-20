@@ -1,0 +1,39 @@
+name: Deploy to Aliyun
+
+on:
+  push:
+    branches:
+      - master
+
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Setup SSH
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.ALIYUN_SSH_KEY }}" > ~/.ssh/aliyun_deploy_key
+          chmod 600 ~/.ssh/aliyun_deploy_key
+          echo "${{ secrets.ALIYUN_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/known_hosts
+
+      - name: Deploy to Aliyun
+        run: |
+          ssh -i ~/.ssh/aliyun_deploy_key \
+          ${{ secrets.ALIYUN_USER }}@${{ secrets.ALIYUN_HOST }} << 'EOF'
+
+          set -e
+
+          cd /www/wwwroot/yongyiblower.com.cn
+
+          echo "正在获取 GitHub 最新代码..."
+
+          git fetch origin master
+          git reset --hard origin/master
+
+          echo "阿里云网站部署完成！"
+
+          EOF
