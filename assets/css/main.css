@@ -83,7 +83,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-accent);outline-o
   display:flex;align-items:center;justify-content:space-between;
 }
 .nav-logo{display:flex;align-items:center;text-decoration:none}
-.nav-logo-img{height:28px;width:auto;display:block}
+.nav-logo-img{height:36px;width:auto;display:block}
 .nav-right{display:flex;align-items:center;gap:28px}
 .nav-links{display:flex;gap:28px;list-style:none;align-items:center}
 .nav-links a{
@@ -676,6 +676,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--c-accent);outline-o
 .hero-image-section.hero-glow::after{
   top:74%;width:65%;
   background:linear-gradient(90deg, transparent 5%, rgba(0,113,227,.15) 15%, rgba(0,113,227,.55) 50%, rgba(0,113,227,.15) 85%, transparent 95%);
+}
+
+/* Contact page — anchor the horizon line between the badge and the title
+   (relative to the centered inner content, so it doesn't drift with viewport height) */
+.hero-contact.hero-glow::after{display:none}
+.hero-contact .hero-inner{position:relative}
+.hero-contact .hero-inner::before{
+  content:'';position:absolute;top:30px;left:50%;transform:translateX(-50%);
+  width:70%;height:2px;border-radius:1px;
+  background:linear-gradient(90deg, transparent 5%, rgba(0,113,227,.12) 15%, rgba(0,113,227,.5) 50%, rgba(0,113,227,.12) 85%, transparent 95%);
 }
 
 
