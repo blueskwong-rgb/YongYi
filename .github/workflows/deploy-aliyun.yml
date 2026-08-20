@@ -15,9 +15,11 @@ jobs:
       - name: Setup SSH
         run: |
           mkdir -p ~/.ssh
+
           echo "${{ secrets.ALIYUN_SSH_KEY }}" > ~/.ssh/aliyun_deploy_key
           chmod 600 ~/.ssh/aliyun_deploy_key
-          echo "${{ secrets.ALIYUN_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+
+          ssh-keyscan -H "${{ secrets.ALIYUN_HOST }}" >> ~/.ssh/known_hosts
           chmod 600 ~/.ssh/known_hosts
 
       - name: Deploy to Aliyun
