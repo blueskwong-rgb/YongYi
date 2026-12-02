@@ -34,7 +34,7 @@
 <link rel="alternate" hreflang="es" href="https://yy-hz.com/es/hardware/">
 <link rel="alternate" hreflang="x-default" href="https://yy-hz.com/hardware/">
 
-<link rel="stylesheet" href="assets/css/main.css?v=1785254400">
+<link rel="stylesheet" href="assets/css/main.css?v=20261202">
 </head>
 <body>
 
@@ -48,18 +48,18 @@
         <li><a href="hardware.html" class="active" data-i18n="nav.hardware">硬件实力</a></li>
         <li><a href="team.html" data-i18n="nav.team">领导团队</a></li><li><a href="contact-us/index.html" data-i18n="nav.contact">联系我们</a></li>
       </ul>
-      <button class="nav-cta" onclick="openQuote()" data-i18n="nav.cta">获取报价</button>
+      <button class="nav-cta" onclick="openQuote(this)" data-i18n="nav.cta">获取报价</button>
       <div class="lang-switcher">
-        <button onclick="setLang('zh')" data-lang="zh">中文</button>
-        <button onclick="setLang('en')" data-lang="en" class="active">EN</button>
-        <button onclick="setLang('es')" data-lang="es">ES</button>
+        <button data-lang="zh">中文</button>
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="es">ES</button>
       </div>
     </div>
-    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="hamburger" id="hamburger" aria-label="菜单" data-i18n-aria="a11y.menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
-<div class="mobile-menu-overlay" id="mobileMenu">
+<div class="mobile-menu-overlay" id="mobileMenu" inert>
   <div class="mobile-menu-panel">
     <ul class="nav-links">
       <li><a href="index.html" data-i18n="nav.facility">关于我们</a></li>
@@ -67,11 +67,11 @@
       <li><a href="hardware.html" class="active" data-i18n="nav.hardware">硬件实力</a></li>
       <li><a href="team.html" data-i18n="nav.team">领导团队</a></li><li><a href="contact-us/index.html" data-i18n="nav.contact">联系我们</a></li>
     </ul>
-    <button class="nav-cta" onclick="openQuote()" data-i18n="nav.cta">获取报价</button>
+    <button class="nav-cta" onclick="openQuote(this)" data-i18n="nav.cta">获取报价</button>
     <div class="lang-switcher">
-      <button onclick="setLang('zh')" data-lang="zh">中文</button>
-      <button onclick="setLang('en')" data-lang="en" class="active">EN</button>
-      <button onclick="setLang('es')" data-lang="es">ES</button>
+      <button data-lang="zh">中文</button>
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
     </div>
   </div>
 </div>
@@ -83,7 +83,7 @@
     <h1 data-i18n="hero.title">高精度吹塑智能制造</h1>
     <p class="subtitle" data-i18n="hero.subtitle">拥有覆盖全流程的先进吹塑生产线，从研发到量产，以精密装备确保卓越品质</p>
     <div class="hero-buttons">
-      <a href="#machines" class="btn-primary" data-i18n="hero.cta">探索设备</a>
+      <a href="hardware.html#machines" class="btn-primary" data-i18n="hero.cta">探索设备</a>
     </div>
   </div>
 </section>
@@ -98,7 +98,7 @@
 <!-- Machine 1 -->
 <section class="section reveal">
   <div class="machine-row">
-    <div class="visual"><div class="img-wrap"><img src="assets/images/machine-1.webp?v=1785254400" alt="大型中空吹塑机" loading="lazy" width="600" height="400"></div></div>
+    <div class="visual"><div class="img-wrap"><img src="assets/images/machine-1.webp?v=20261202" alt="大型中空吹塑机" loading="lazy" width="600" height="400"></div></div>
     <div class="info">
       <span class="section-label" data-i18n="m1.label">核心设备 01</span>
       <h3 data-i18n="m1.title">大型中空吹塑成型机</h3>
@@ -122,7 +122,7 @@
 <!-- Machine 2 -->
 <section class="section section-light reveal">
   <div class="machine-row reverse">
-    <div class="visual"><div class="img-wrap"><img src="assets/images/machine-2.webp?v=1785254400" alt="多层共挤吹塑机" loading="lazy" width="600" height="400"></div></div>
+    <div class="visual"><div class="img-wrap"><img src="assets/images/machine-2.webp?v=20261202" alt="多层共挤吹塑机" loading="lazy" width="600" height="400"></div></div>
     <div class="info">
       <span class="section-label" data-i18n="m2.label">核心设备 02</span>
       <h3 data-i18n="m2.title">多层共挤吹塑机</h3>
@@ -146,7 +146,7 @@
 <!-- Machine 3 -->
 <section class="section reveal">
   <div class="machine-row">
-    <div class="visual"><div class="img-wrap"><img src="assets/images/machine-3.webp?v=1785254400" alt="透明线全自动吹塑机" loading="lazy" width="600" height="400"></div></div>
+    <div class="visual"><div class="img-wrap"><img src="assets/images/machine-3.webp?v=20261202" alt="透明线全自动吹塑机" loading="lazy" width="600" height="400"></div></div>
     <div class="info">
       <span class="section-label" data-i18n="m3.label">核心设备 03</span>
       <h3 data-i18n="m3.title">透明线全自动吹塑机</h3>
@@ -170,7 +170,7 @@
 <!-- Machine 4 -->
 <section class="section section-light reveal">
   <div class="machine-row reverse">
-    <div class="visual"><div class="img-wrap"><img src="assets/images/machine-4.webp?v=1785254400" alt="全自动后处理产线" loading="lazy" width="600" height="400"></div></div>
+    <div class="visual"><div class="img-wrap"><img src="assets/images/machine-4.webp?v=20261202" alt="全自动后处理产线" loading="lazy" width="600" height="400"></div></div>
     <div class="info">
       <span class="section-label" data-i18n="m4.label">核心设备 04</span>
       <h3 data-i18n="m4.title">全自动后处理产线</h3>
@@ -271,7 +271,7 @@
   <span class="section-label" data-i18n="cta.label">参观工厂</span>
   <h2 data-i18n="cta.title">亲眼见证我们的制造实力</h2>
   <p class="subtitle" data-i18n="cta.subtitle">预约工厂参观，了解我们如何通过精密装备和严格品控，为您打造完美的吹塑产品。</p>
-  <button class="btn-primary" onclick="openQuote()" data-i18n="cta.btn">预约参观 →</button>
+  <button class="btn-primary" onclick="openQuote(this)" data-i18n="cta.btn">预约参观 →</button>
 </section>
 
 <footer class="site-footer">
@@ -285,17 +285,17 @@
   </div>
 </footer>
 
-<div class="modal-overlay" id="quoteModal">
+<dialog class="modal-overlay" id="quoteModal" aria-labelledby="quote-title">
   <div class="modal-card">
-    <button class="modal-close" onclick="closeQuote()">✕</button>
-    <h2 data-i18n="quote.title">获取免费报价</h2>
+    <button class="modal-close" aria-label="关闭" data-i18n-aria="common.close" onclick="closeQuote()">✕</button>
+    <h2 id="quote-title" data-i18n="quote.title">获取免费报价</h2>
     <p class="modal-sub" data-i18n="quote.subtitle">填写以下表单，我们将在24小时内回复您。</p>
     <form id="quoteForm">
-      <div class="form-group"><label data-i18n="quote.name">您的姓名 *</label><input type="text" name="name" required></div>
-      <div class="form-group"><label data-i18n="quote.email">邮箱地址 *</label><input type="email" name="email" required></div>
-      <div class="form-group"><label data-i18n="quote.company">公司名称（选填）</label><input type="text" name="company"></div>
-      <div class="form-group"><label data-i18n="quote.phone">联系电话（选填）</label><input type="tel" name="phone"></div>
-      <div class="form-group"><label data-i18n="quote.message">留言 / 需求描述</label><textarea name="message"></textarea></div>
+      <div class="form-group"><label for="quote-name" data-i18n="quote.name">您的姓名 *</label><input type="text" id="quote-name" name="name" required></div>
+      <div class="form-group"><label for="quote-email" data-i18n="quote.email">邮箱地址 *</label><input type="email" id="quote-email" name="email" required></div>
+      <div class="form-group"><label for="quote-company" data-i18n="quote.company">公司名称（选填）</label><input type="text" id="quote-company" name="company"></div>
+      <div class="form-group"><label for="quote-phone" data-i18n="quote.phone">联系电话（选填）</label><input type="tel" id="quote-phone" name="phone"></div>
+      <div class="form-group"><label for="quote-message" data-i18n="quote.message">留言 / 需求描述</label><textarea id="quote-message" name="message"></textarea></div>
       <button type="submit" class="form-submit" data-i18n="quote.submit">提交询价 →</button>
     </form>
     <div class="form-success">
@@ -304,11 +304,11 @@
       <p data-i18n="quote.successMsg">您的询价已提交。我们的团队将在24小时内给您发送详细报价。</p>
     </div>
   </div>
-</div>
+</dialog>
 
-<script src="assets/js/main.js?v=1785254400"></script>
+<script src="assets/js/main.js?v=20261202"></script>
 <script>
-mergeTranslations({
+if (window.mergeTranslations) mergeTranslations({
   zh: {
     'page.title':'永益吹塑 — 硬件实力',
     'hero.badge':'先进制造','hero.title':'高精度吹塑智能制造','hero.subtitle':'拥有覆盖全流程的先进吹塑生产线，从研发到量产，以精密装备确保卓越品质','hero.cta':'探索设备',
@@ -394,7 +394,7 @@ mergeTranslations({
     'cta.label':'Visita a Fábrica','cta.title':'Vea Nuestro Poder de Fabricación','cta.subtitle':'Programe una visita para ver cómo creamos productos perfectos.','cta.btn':'Agendar Visita →',
   }
 });
-setLang(getLang());
+
 </script>
 <!-- Breadcrumb JSON-LD -->
 <script type="application/ld+json">

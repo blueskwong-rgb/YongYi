@@ -4,7 +4,37 @@
   <!-- Homepage -->
   <url>
     <loc>https://yy-hz.com/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/"/>
@@ -15,7 +45,37 @@
   <!-- Products Listing -->
   <url>
     <loc>https://yy-hz.com/products/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/products/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/products/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/products/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/"/>
@@ -26,7 +86,37 @@
   <!-- Product Detail Pages -->
   <url>
     <loc>https://yy-hz.com/products/kayak/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/kayak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/kayak/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/kayak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/kayak/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/products/kayak/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/kayak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/kayak/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/kayak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/kayak/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/products/kayak/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/kayak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/kayak/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/kayak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/kayak/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/products/kayak/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/kayak/"/>
@@ -36,7 +126,37 @@
   </url>
   <url>
     <loc>https://yy-hz.com/products/cooler-box/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/cooler-box/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/cooler-box/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/cooler-box/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/cooler-box/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/products/cooler-box/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/cooler-box/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/cooler-box/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/cooler-box/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/cooler-box/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/products/cooler-box/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/cooler-box/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/cooler-box/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/cooler-box/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/cooler-box/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/products/cooler-box/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/cooler-box/"/>
@@ -46,7 +166,37 @@
   </url>
   <url>
     <loc>https://yy-hz.com/products/table-set/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/table-set/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/table-set/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/table-set/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/table-set/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/products/table-set/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/table-set/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/table-set/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/table-set/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/table-set/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/products/table-set/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/table-set/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/table-set/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/table-set/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/table-set/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/products/table-set/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/table-set/"/>
@@ -56,7 +206,37 @@
   </url>
   <url>
     <loc>https://yy-hz.com/products/slide/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/slide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/slide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/slide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/slide/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/products/slide/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/slide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/slide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/slide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/slide/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/products/slide/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/slide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/slide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/slide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/slide/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/products/slide/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/slide/"/>
@@ -66,7 +246,37 @@
   </url>
   <url>
     <loc>https://yy-hz.com/products/playhouse/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/playhouse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/playhouse/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/playhouse/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/playhouse/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/products/playhouse/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/playhouse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/playhouse/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/playhouse/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/playhouse/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/products/playhouse/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/playhouse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/playhouse/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/playhouse/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/playhouse/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/products/playhouse/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/playhouse/"/>
@@ -76,7 +286,37 @@
   </url>
   <url>
     <loc>https://yy-hz.com/products/tool-box/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/tool-box/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/tool-box/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/tool-box/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/tool-box/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/products/tool-box/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/tool-box/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/tool-box/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/tool-box/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/tool-box/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/products/tool-box/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/tool-box/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/tool-box/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/tool-box/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/tool-box/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/products/tool-box/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/tool-box/"/>
@@ -86,7 +326,37 @@
   </url>
   <url>
     <loc>https://yy-hz.com/products/traffic-cone/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/traffic-cone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/traffic-cone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/traffic-cone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/traffic-cone/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/products/traffic-cone/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/traffic-cone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/traffic-cone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/traffic-cone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/traffic-cone/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/products/traffic-cone/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/traffic-cone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/traffic-cone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/traffic-cone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/traffic-cone/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/products/traffic-cone/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/traffic-cone/"/>
@@ -96,7 +366,37 @@
   </url>
   <url>
     <loc>https://yy-hz.com/products/chemical-drum/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/chemical-drum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/chemical-drum/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/chemical-drum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/chemical-drum/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/products/chemical-drum/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/chemical-drum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/chemical-drum/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/chemical-drum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/chemical-drum/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/products/chemical-drum/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/chemical-drum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/chemical-drum/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/chemical-drum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/chemical-drum/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/products/chemical-drum/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/chemical-drum/"/>
@@ -106,7 +406,37 @@
   </url>
   <url>
     <loc>https://yy-hz.com/products/vent-duct/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/vent-duct/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/vent-duct/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/vent-duct/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/vent-duct/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/products/vent-duct/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/vent-duct/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/vent-duct/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/vent-duct/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/vent-duct/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/products/vent-duct/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/vent-duct/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/vent-duct/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/vent-duct/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/vent-duct/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/products/vent-duct/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/vent-duct/"/>
@@ -116,7 +446,37 @@
   </url>
   <url>
     <loc>https://yy-hz.com/products/water-tank/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/water-tank/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/water-tank/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/water-tank/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/water-tank/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/products/water-tank/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/water-tank/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/water-tank/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/water-tank/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/water-tank/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/products/water-tank/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/water-tank/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/water-tank/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/water-tank/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/water-tank/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/products/water-tank/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/water-tank/"/>
@@ -126,7 +486,37 @@
   </url>
   <url>
     <loc>https://yy-hz.com/products/pallet/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/pallet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/pallet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/pallet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/pallet/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/products/pallet/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/pallet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/pallet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/pallet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/pallet/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/products/pallet/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/pallet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/pallet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/pallet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/pallet/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/products/pallet/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/pallet/"/>
@@ -136,7 +526,37 @@
   </url>
   <url>
     <loc>https://yy-hz.com/products/humidifier/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/humidifier/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/humidifier/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/humidifier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/humidifier/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/products/humidifier/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/humidifier/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/humidifier/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/humidifier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/humidifier/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/products/humidifier/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/humidifier/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/humidifier/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/humidifier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/humidifier/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/products/humidifier/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/products/humidifier/"/>
@@ -147,7 +567,37 @@
   <!-- Hardware -->
   <url>
     <loc>https://yy-hz.com/hardware/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/hardware/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/hardware/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/hardware/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/hardware/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/hardware/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/hardware/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/hardware/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/hardware/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/hardware/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/hardware/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/hardware/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/hardware/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/hardware/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/hardware/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/hardware/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/hardware/"/>
@@ -158,7 +608,37 @@
   <!-- Team -->
   <url>
     <loc>https://yy-hz.com/team/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/team/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/team/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/team/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/team/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/team/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/team/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/team/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/team/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/team/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/team/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/team/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/team/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/team/"/>
@@ -169,7 +649,37 @@
   <!-- Contact Channels -->
   <url>
     <loc>https://yy-hz.com/contact-us/</loc>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/contact-us/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/contact-us/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/contact-us/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/contact-us/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/contact-us/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/contact-us/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/contact-us/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/contact-us/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/contact-us/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/contact-us/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/contact-us/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/contact-us/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/contact-us/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/contact-us/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/contact-us/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/contact-us/"/>
@@ -180,7 +690,37 @@
   <!-- FAQ -->
   <url>
     <loc>https://yy-hz.com/faq/</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/faq/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/zh/faq/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/faq/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/en/faq/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yy-hz.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yy-hz.com/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yy-hz.com/faq/"/>
+  </url>
+  <url>
+    <loc>https://yy-hz.com/es/faq/</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh" href="https://yy-hz.com/zh/faq/"/>

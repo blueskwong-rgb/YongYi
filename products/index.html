@@ -31,7 +31,7 @@
 <link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/">
 <link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/">
 
-<link rel="stylesheet" href="../assets/css/main.css?v=1785254400">
+<link rel="stylesheet" href="../assets/css/main.css?v=20261202">
 
 <script type="application/ld+json">
 {
@@ -68,18 +68,18 @@
         <li><a href="../hardware.html" data-i18n="nav.hardware">硬件实力</a></li>
         <li><a href="../team.html" data-i18n="nav.team">领导团队</a></li><li><a href="../contact-us/index.html" data-i18n="nav.contact">联系我们</a></li>
       </ul>
-      <button class="nav-cta" onclick="openQuote()" data-i18n="nav.cta">获取报价</button>
+      <button class="nav-cta" onclick="openQuote(this)" data-i18n="nav.cta">获取报价</button>
       <div class="lang-switcher">
-        <button onclick="setLang('zh')" data-lang="zh">中文</button>
-        <button onclick="setLang('en')" data-lang="en" class="active">EN</button>
-        <button onclick="setLang('es')" data-lang="es">ES</button>
+        <button data-lang="zh">中文</button>
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="es">ES</button>
       </div>
     </div>
-    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="hamburger" id="hamburger" aria-label="菜单" data-i18n-aria="a11y.menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
-<div class="mobile-menu-overlay" id="mobileMenu">
+<div class="mobile-menu-overlay" id="mobileMenu" inert>
   <div class="mobile-menu-panel">
     <ul class="nav-links">
       <li><a href="../index.html" data-i18n="nav.facility">关于我们</a></li>
@@ -87,11 +87,11 @@
       <li><a href="../hardware.html" data-i18n="nav.hardware">硬件实力</a></li>
       <li><a href="../team.html" data-i18n="nav.team">领导团队</a></li><li><a href="../contact-us/index.html" data-i18n="nav.contact">联系我们</a></li>
     </ul>
-    <button class="nav-cta" onclick="openQuote()" data-i18n="nav.cta">获取报价</button>
+    <button class="nav-cta" onclick="openQuote(this)" data-i18n="nav.cta">获取报价</button>
     <div class="lang-switcher">
-      <button onclick="setLang('zh')" data-lang="zh">中文</button>
-      <button onclick="setLang('en')" data-lang="en" class="active">EN</button>
-      <button onclick="setLang('es')" data-lang="es">ES</button>
+      <button data-lang="zh">中文</button>
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
     </div>
   </div>
 </div>
@@ -135,7 +135,7 @@
       <div class="card-body">
         <h3><a href="kayak.html" data-i18n="p1.title">吹塑皮划艇</a></h3>
         <p class="card-specs" data-i18n="p1.specs">双层HDPE一体成型 · 150kg承重 · 仅22kg · 抗UV防老化 · 湖泊河流适用</p>
-        <button class="card-btn" onclick="openQuote()" data-i18n="common.inquire">立即询价</button>
+        <button class="card-btn" onclick="openQuote(this)" data-i18n="common.inquire">立即询价</button>
       </div>
     </div>
 
@@ -147,7 +147,7 @@
       <div class="card-body">
         <h3><a href="cooler-box.html" data-i18n="p2.title">蓝色保温箱</a></h3>
         <p class="card-specs" data-i18n="p2.specs">72小时长效保温 · 45L大容量 · 200kg承重可坐 · PU发泡隔热层 · 食品级内胆</p>
-        <button class="card-btn" onclick="openQuote()" data-i18n="common.inquire">立即询价</button>
+        <button class="card-btn" onclick="openQuote(this)" data-i18n="common.inquire">立即询价</button>
       </div>
     </div>
 
@@ -158,7 +158,7 @@
       <div class="card-body">
         <h3><a href="table-set.html" data-i18n="p3.title">吹塑户外桌凳套装</a></h3>
         <p class="card-specs" data-i18n="p3.specs">1桌4凳套装 · 仿木纹纹理 · 防水防晒免保养 · 圆角安全设计 · 轻量便携</p>
-        <button class="card-btn" onclick="openQuote()" data-i18n="common.inquire">立即询价</button>
+        <button class="card-btn" onclick="openQuote(this)" data-i18n="common.inquire">立即询价</button>
       </div>
     </div>
 
@@ -170,7 +170,7 @@
       <div class="card-body">
         <h3><a href="slide.html" data-i18n="p4.title">吹塑儿童滑梯</a></h3>
         <p class="card-specs" data-i18n="p4.specs">食品级HDPE材质 · 圆角安全无毛刺 · 模块化自由组合 · GB/CE认证 · 2-8岁适用</p>
-        <button class="card-btn" onclick="openQuote()" data-i18n="common.inquire">立即询价</button>
+        <button class="card-btn" onclick="openQuote(this)" data-i18n="common.inquire">立即询价</button>
       </div>
     </div>
 
@@ -182,7 +182,7 @@
       <div class="card-body">
         <h3><a href="playhouse.html" data-i18n="p5.title">吹塑儿童游戏屋</a></h3>
         <p class="card-specs" data-i18n="p5.specs">吹塑面板拼装结构 · 仿真门窗设计 · 通风透光 · 稳固耐用 · ../ASTM认证</p>
-        <button class="card-btn" onclick="openQuote()" data-i18n="common.inquire">立即询价</button>
+        <button class="card-btn" onclick="openQuote(this)" data-i18n="common.inquire">立即询价</button>
       </div>
     </div>
 
@@ -193,7 +193,7 @@
       <div class="card-body">
         <h3><a href="tool-box.html" data-i18n="p6.title">吹塑工具箱</a></h3>
         <p class="card-specs" data-i18n="p6.specs">中空吹塑一体成型 · 抗冲击耐摔打 · IP54防尘防水 · 可定制内衬 · 工业级防护</p>
-        <button class="card-btn" onclick="openQuote()" data-i18n="common.inquire">立即询价</button>
+        <button class="card-btn" onclick="openQuote(this)" data-i18n="common.inquire">立即询价</button>
       </div>
     </div>
 
@@ -204,7 +204,7 @@
       <div class="card-body">
         <h3><a href="traffic-cone.html" data-i18n="p7.title">吹塑路锥</a></h3>
         <p class="card-specs" data-i18n="p7.specs">高可见荧光橙 · 抗UV不褪色 · 可堆叠收纳 · 反光条可选 · 道路交通安全设施</p>
-        <button class="card-btn" onclick="openQuote()" data-i18n="common.inquire">立即询价</button>
+        <button class="card-btn" onclick="openQuote(this)" data-i18n="common.inquire">立即询价</button>
       </div>
     </div>
 
@@ -215,7 +215,7 @@
       <div class="card-body">
         <h3><a href="chemical-drum.html" data-i18n="p8.title">吹塑化工桶</a></h3>
         <p class="card-specs" data-i18n="p8.specs">25L-200L多规格 · HDPE耐酸碱腐蚀 · 食品级可选 · 堆码稳定 · UN认证可出口</p>
-        <button class="card-btn" onclick="openQuote()" data-i18n="common.inquire">立即询价</button>
+        <button class="card-btn" onclick="openQuote(this)" data-i18n="common.inquire">立即询价</button>
       </div>
     </div>
 
@@ -226,7 +226,7 @@
       <div class="card-body">
         <h3><a href="vent-duct.html" data-i18n="p9.title">吹塑汽车通风管</a></h3>
         <p class="card-specs" data-i18n="p9.specs">异型中空吹塑 · 耐高温PP材质 · 精准尺寸配合 · 轻量化设计 · 汽车空调系统配件</p>
-        <button class="card-btn" onclick="openQuote()" data-i18n="common.inquire">立即询价</button>
+        <button class="card-btn" onclick="openQuote(this)" data-i18n="common.inquire">立即询价</button>
       </div>
     </div>
 
@@ -237,7 +237,7 @@
       <div class="card-body">
         <h3><a href="water-tank.html" data-i18n="p10.title">吹塑蓄水箱</a></h3>
         <p class="card-specs" data-i18n="p10.specs">50L-500L多容量 · 抗UV耐候 · 食品级HDPE · 带出水接口 · 家用/农用储水</p>
-        <button class="card-btn" onclick="openQuote()" data-i18n="common.inquire">立即询价</button>
+        <button class="card-btn" onclick="openQuote(this)" data-i18n="common.inquire">立即询价</button>
       </div>
     </div>
 
@@ -248,7 +248,7 @@
       <div class="card-body">
         <h3><a href="pallet.html" data-i18n="p11.title">吹塑托盘</a></h3>
         <p class="card-specs" data-i18n="p11.specs">双面可卸 · 静载2吨动载1吨 · 耐酸碱耐油污 · 可堆叠3层 · 重型物流周转专用</p>
-        <button class="card-btn" onclick="openQuote()" data-i18n="common.inquire">立即询价</button>
+        <button class="card-btn" onclick="openQuote(this)" data-i18n="common.inquire">立即询价</button>
       </div>
     </div>
 
@@ -259,7 +259,7 @@
       <div class="card-body">
         <h3><a href="humidifier.html" data-i18n="p12.title">吹塑加湿器水壶</a></h3>
         <p class="card-specs" data-i18n="p12.specs">异型吹塑成型 · 透明/半透明可选 · 精准接口配合 · 耐水垢易清洗 · 家电水箱配件</p>
-        <button class="card-btn" onclick="openQuote()" data-i18n="common.inquire">立即询价</button>
+        <button class="card-btn" onclick="openQuote(this)" data-i18n="common.inquire">立即询价</button>
       </div>
     </div>
 
@@ -270,7 +270,7 @@
   <span class="section-label" data-i18n="cta.label">批量采购</span>
   <h2 data-i18n="cta.title">寻找专属定制方案？</h2>
   <p class="subtitle" data-i18n="cta.subtitle">支持 OEM/ODM 定制，提供全流程吹塑制品解决方案</p>
-  <button class="btn-primary" onclick="openQuote()" data-i18n="cta.btn">立即咨询 →</button>
+  <button class="btn-primary" onclick="openQuote(this)" data-i18n="cta.btn">立即咨询 →</button>
 </section>
 
 <footer class="site-footer">
@@ -284,17 +284,17 @@
   </div>
 </footer>
 
-<div class="modal-overlay" id="quoteModal">
+<dialog class="modal-overlay" id="quoteModal" aria-labelledby="quote-title">
   <div class="modal-card">
-    <button class="modal-close" onclick="closeQuote()">✕</button>
-    <h2 data-i18n="quote.title">获取免费报价</h2>
+    <button class="modal-close" aria-label="关闭" data-i18n-aria="common.close" onclick="closeQuote()">✕</button>
+    <h2 id="quote-title" data-i18n="quote.title">获取免费报价</h2>
     <p class="modal-sub" data-i18n="quote.subtitle">填写以下表单，我们将在24小时内回复您。</p>
     <form id="quoteForm">
-      <div class="form-group"><label data-i18n="quote.name">您的姓名 *</label><input type="text" name="name" required></div>
-      <div class="form-group"><label data-i18n="quote.email">邮箱地址 *</label><input type="email" name="email" required></div>
-      <div class="form-group"><label data-i18n="quote.company">公司名称（选填）</label><input type="text" name="company"></div>
-      <div class="form-group"><label data-i18n="quote.phone">联系电话（选填）</label><input type="tel" name="phone"></div>
-      <div class="form-group"><label data-i18n="quote.message">留言 / 需求描述</label><textarea name="message"></textarea></div>
+      <div class="form-group"><label for="quote-name" data-i18n="quote.name">您的姓名 *</label><input type="text" id="quote-name" name="name" required></div>
+      <div class="form-group"><label for="quote-email" data-i18n="quote.email">邮箱地址 *</label><input type="email" id="quote-email" name="email" required></div>
+      <div class="form-group"><label for="quote-company" data-i18n="quote.company">公司名称（选填）</label><input type="text" id="quote-company" name="company"></div>
+      <div class="form-group"><label for="quote-phone" data-i18n="quote.phone">联系电话（选填）</label><input type="tel" id="quote-phone" name="phone"></div>
+      <div class="form-group"><label for="quote-message" data-i18n="quote.message">留言 / 需求描述</label><textarea id="quote-message" name="message"></textarea></div>
       <button type="submit" class="form-submit" data-i18n="quote.submit">提交询价 →</button>
     </form>
     <div class="form-success">
@@ -303,9 +303,9 @@
       <p data-i18n="quote.successMsg">您的询价已提交。我们的团队将在24小时内给您发送详细报价。</p>
     </div>
   </div>
-</div>
+</dialog>
 
-<script src="../assets/js/main.js?v=1785254400"></script>
+<script src="../assets/js/main.js?v=20261202"></script>
 <script>
 document.querySelectorAll('.cat-btn').forEach(btn => {
   btn.addEventListener('click', () => {
@@ -318,12 +318,12 @@ document.querySelectorAll('.cat-btn').forEach(btn => {
   });
 });
 
-mergeTranslations({
+if (window.mergeTranslations) mergeTranslations({
   zh: {
     'page.title':'永益吹塑 — 产品展示',
     'hero.badge':'产品目录','hero.title':'高端吹塑制品','hero.subtitle':'从户外装备到工业包装，12大品类满足多元需求',
     'filter.all':'全部','filter.outdoor':'户外运动','filter.kids':'儿童用品','filter.industrial':'工业包装','filter.home':'家居户外',
-    'common.inquire':'查看详情','p1.badge':'热卖','p1.title':'吹塑皮划艇','p1.specs':'双层HDPE一体成型 · 150kg承重 · 仅22kg · 抗UV防老化 · 湖泊河流适用',
+    'common.inquire':'立即询价','p1.badge':'热卖','p1.title':'吹塑皮划艇','p1.specs':'双层HDPE一体成型 · 150kg承重 · 仅22kg · 抗UV防老化 · 湖泊河流适用',
     'p2.badge':'热卖','p2.title':'蓝色保温箱','p2.specs':'72小时长效保温 · 45L大容量 · 200kg承重可坐 · PU发泡隔热层 · 食品级内胆',
     'p3.title':'吹塑户外桌凳套装','p3.specs':'1桌4凳套装 · 仿木纹纹理 · 防水防晒免保养 · 圆角安全设计 · 轻量便携',
     'p4.badge':'爆款','p4.title':'吹塑儿童滑梯','p4.specs':'食品级HDPE材质 · 圆角安全无毛刺 · 模块化自由组合 · GB/CE认证 · 2-8岁适用',
@@ -340,7 +340,7 @@ mergeTranslations({
   en: {
     'page.title':'Yongyi — Products','hero.badge':'PRODUCT CATALOG','hero.title':'Premium Blow Molded Products','hero.subtitle':'From outdoor gear to industrial packaging, 12 categories for diverse needs',
     'filter.all':'All','filter.outdoor':'Outdoor','filter.kids':'Kids','filter.industrial':'Industrial','filter.home':'Home & Garden',
-    'common.inquire':'View Details','p1.badge':'Best Seller','p1.title':'Blow Molded Kayak','p1.specs':'Double-layer HDPE · 150kg load · Only 22kg · UV resistant · Lake & river ready',
+    'common.inquire':'Request a Quote','p1.badge':'Best Seller','p1.title':'Blow Molded Kayak','p1.specs':'Double-layer HDPE · 150kg load · Only 22kg · UV resistant · Lake & river ready',
     'p2.badge':'Best Seller','p2.title':'Blue Cooler Box','p2.specs':'72h cooling · 45L capacity · 200kg load · PU foam insulation · Food-grade liner',
     'p3.title':'Outdoor Table & Stool Set','p3.specs':'1 Table + 4 Stools · Wood-grain finish · Waterproof & UV-proof · Safe rounded corners · Lightweight',
     'p4.badge':'Hot','p4.title':'Children\'s Slide','p4.specs':'Food-grade HDPE · Rounded safety edges · Modular · GB/CE certified · Ages 2-8',
@@ -357,7 +357,7 @@ mergeTranslations({
   es: {
     'page.title':'Yongyi — Productos','hero.badge':'CATÁLOGO','hero.title':'Productos Premium de Soplado','hero.subtitle':'Desde equipamiento outdoor hasta envases industriales, 12 categorías',
     'filter.all':'Todo','filter.outdoor':'Aire Libre','filter.kids':'Infantil','filter.industrial':'Industrial','filter.home':'Hogar & Jardín',
-    'common.inquire':'Ver Detalles','p1.badge':'Más Vendido','p1.title':'Kayak de Soplado','p1.specs':'Doble capa HDPE · 150kg carga · Solo 22kg · Anti-UV · Para lagos y ríos',
+    'common.inquire':'Solicitar presupuesto','p1.badge':'Más Vendido','p1.title':'Kayak de Soplado','p1.specs':'Doble capa HDPE · 150kg carga · Solo 22kg · Anti-UV · Para lagos y ríos',
     'p2.badge':'Más Vendido','p2.title':'Nevera Azul','p2.specs':'72h refrigeración · 45L capacidad · 200kg carga · Aislamiento PU · Grado alimenticio',
     'p3.title':'Juego Mesa y Taburetes','p3.specs':'1 Mesa + 4 Taburetes · Acabado madera · Impermeable · Bordes redondeados · Ligero',
     'p4.badge':'Popular','p4.title':'Tobogán Infantil','p4.specs':'HDPE alimenticio · Bordes seguros · Modular · Certificado GB/CE · Edad 2-8',
@@ -372,7 +372,7 @@ mergeTranslations({
     'cta.label':'Compra al por Mayor','cta.title':'¿Busca Soluciones Personalizadas?','cta.subtitle':'OEM/ODM disponible, soluciones integrales de soplado','cta.btn':'Consultar →',
   }
 });
-setLang(getLang());
+
 </script>
 
 <script type="application/ld+json">

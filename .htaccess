@@ -15,31 +15,23 @@ RewriteCond %{HTTPS} off
 RewriteCond %{HTTP_HOST} !^localhost [NC]
 RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
 
-# --- 2. Specific redirects (must precede general .html redirect) ---
-RewriteRule ^product\.html$ /products/ [R=301,L]
-RewriteRule ^product/$ /products/ [R=301,L]
-RewriteRule ^products/index\.html$ /products/ [R=301,L]
-RewriteRule ^products/index/$ /products/ [R=301,L]
-RewriteRule ^contact-us/index\.html$ /contact-us/ [R=301,L]
-# Legacy contact page superseded by /contact-us/
-RewriteRule ^contact/$ /contact-us/ [R=301,L]
-RewriteRule ^contact/index\.html$ /contact-us/ [R=301,L]
+# --- 2. Redirect legacy public URLs, preserving the selected language ---
+RewriteRule ^((?:en/|zh/|es/)?)product(?:\.html|/)$ /$1products/ [R=301,L]
+RewriteRule ^((?:en/|zh/|es/)?)contact/(?:index\.html)?$ /$1contact-us/ [R=301,L]
 
-# --- 3. External redirect: .html → clean URL (avoid duplicate content) ---
+# DirectoryIndex also requests index.html internally. Redirect only browser requests.
+RewriteCond %{THE_REQUEST} \s/[^?\s]*index\.html[?\s]
+RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
+RewriteRule ^(.*/)?index/$ /$1 [R=301,L]
+
+# --- 3. External redirect: .html → clean URL ---
 RewriteCond %{THE_REQUEST} \s/(.+)\.html[\s?]
 RewriteRule ^(.+)\.html$ /$1/ [R=301,L]
 
-# --- 4. Language-prefix internal rewrites ---
-# /en/ /zh/ /es/ root → index.html
-RewriteRule ^(en|zh|es)/$ /index.html [L]
-# Directory-based pages (use index.html in subdirectories)
-RewriteRule ^(en|zh|es)/products/$ /products/index.html [L]
-RewriteRule ^(en|zh|es)/contact/$ /contact-us/index.html [L]
-RewriteRule ^(en|zh|es)/contact-us/$ /contact-us/index.html [L]
-RewriteRule ^(en|zh|es)/faq/$ /faq/index.html [L]
-RewriteRule ^(en|zh|es)/thank-you/$ /thank-you/index.html [L]
-# /en/path/ /zh/path/ /es/path/ → /path.html (file-based pages)
-RewriteRule ^(en|zh|es)/(.+)/$ /$2.html [L]
+# --- 4. Serve language-prefixed pages without triggering public redirects ---
+RewriteRule ^(en|zh|es)/$ index.html [END]
+RewriteRule ^(en|zh|es)/(products|contact-us|faq|thank-you)/$ $2/index.html [END]
+RewriteRule ^(en|zh|es)/(.+)/$ $2.html [END]
 
 # --- 5. Add trailing slash to clean URLs (SEO consistency) ---
 RewriteCond %{REQUEST_FILENAME} !-f

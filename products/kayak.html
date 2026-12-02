@@ -27,7 +27,7 @@
 <link rel="alternate" hreflang="en" href="https://yy-hz.com/en/products/kayak/">
 <link rel="alternate" hreflang="es" href="https://yy-hz.com/es/products/kayak/">
 <link rel="alternate" hreflang="x-default" href="https://yy-hz.com/products/kayak/">
-<link rel="stylesheet" href="../assets/css/main.css?v=1785254400">
+<link rel="stylesheet" href="../assets/css/main.css?v=20261202">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -59,17 +59,17 @@
         <li><a href="../hardware.html" data-i18n="nav.hardware">硬件实力</a></li>
         <li><a href="../team.html" data-i18n="nav.team">领导团队</a></li><li><a href="../contact-us/index.html" data-i18n="nav.contact">联系我们</a></li>
       </ul>
-      <button class="nav-cta" onclick="openQuote()" data-i18n="nav.cta">获取报价</button>
+      <button class="nav-cta" onclick="openQuote(this)" data-i18n="nav.cta">获取报价</button>
       <div class="lang-switcher">
-        <button onclick="setLang('zh')" data-lang="zh">中文</button>
-        <button onclick="setLang('en')" data-lang="en" class="active">EN</button>
-        <button onclick="setLang('es')" data-lang="es">ES</button>
+        <button data-lang="zh">中文</button>
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="es">ES</button>
       </div>
     </div>
-    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="hamburger" id="hamburger" aria-label="菜单" data-i18n-aria="a11y.menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
   </div>
 </nav>
-<div class="mobile-menu-overlay" id="mobileMenu">
+<div class="mobile-menu-overlay" id="mobileMenu" inert>
   <div class="mobile-menu-panel">
     <ul class="nav-links">
       <li><a href="../index.html" data-i18n="nav.facility">关于我们</a></li>
@@ -77,11 +77,11 @@
       <li><a href="../hardware.html" data-i18n="nav.hardware">硬件实力</a></li>
       <li><a href="../team.html" data-i18n="nav.team">领导团队</a></li><li><a href="../contact-us/index.html" data-i18n="nav.contact">联系我们</a></li>
     </ul>
-    <button class="nav-cta" onclick="openQuote()" data-i18n="nav.cta">获取报价</button>
+    <button class="nav-cta" onclick="openQuote(this)" data-i18n="nav.cta">获取报价</button>
     <div class="lang-switcher">
-      <button onclick="setLang('zh')" data-lang="zh">中文</button>
-      <button onclick="setLang('en')" data-lang="en" class="active">EN</button>
-      <button onclick="setLang('es')" data-lang="es">ES</button>
+      <button data-lang="zh">中文</button>
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
     </div>
   </div>
 </div>
@@ -100,7 +100,7 @@
     <h1 data-i18n="p.name">吹塑皮划艇</h1>
     <p class="subtitle" data-i18n="p.subtitle">双层HDPE一体成型 · 150kg承重 · 仅22kg · 抗UV防老化 · 湖泊河流适用</p>
     <div class="hero-buttons">
-      <button class="btn-primary" onclick="openQuote()" data-i18n="p.cta">获取免费报价 →</button>
+      <button class="btn-primary" onclick="openQuote(this)" data-i18n="p.cta">获取免费报价 →</button>
     </div>
   </div>
 </section>
@@ -132,15 +132,15 @@
   <div class="product-grid">
     <div class="product-card">
       <div class="img-wrap"><a href="cooler-box.html"><img src="../assets/images/cooler-box.webp" alt="蓝色保温箱" loading="lazy" width="500" height="500"></a></div>
-      <div class="card-body"><h3><a href="cooler-box.html" data-i18n="p.rel1.name">蓝色保温箱</a></h3><p class="card-specs" data-i18n="p.rel1.specs">72小时长效保温 · 45L大容量 · PU发泡隔热层</p><button class="card-btn" onclick="openQuote()" data-i18n="p.rel1.btn">立即询价</button></div>
+      <div class="card-body"><h3><a href="cooler-box.html" data-i18n="p.rel1.name">蓝色保温箱</a></h3><p class="card-specs" data-i18n="p.rel1.specs">72小时长效保温 · 45L大容量 · PU发泡隔热层</p><button class="card-btn" onclick="openQuote(this)" data-i18n="p.rel1.btn">立即询价</button></div>
     </div>
     <div class="product-card">
       <div class="img-wrap"><a href="table-set.html"><img src="../assets/images/outdoor-table-set.webp" alt="吹塑户外桌凳" loading="lazy" width="500" height="500"></a></div>
-      <div class="card-body"><h3><a href="table-set.html" data-i18n="p.rel2.name">吹塑户外桌凳套装</a></h3><p class="card-specs" data-i18n="p.rel2.specs">1桌4凳套装 · 仿木纹纹理 · 防水防晒</p><button class="card-btn" onclick="openQuote()" data-i18n="p.rel2.btn">立即询价</button></div>
+      <div class="card-body"><h3><a href="table-set.html" data-i18n="p.rel2.name">吹塑户外桌凳套装</a></h3><p class="card-specs" data-i18n="p.rel2.specs">1桌4凳套装 · 仿木纹纹理 · 防水防晒</p><button class="card-btn" onclick="openQuote(this)" data-i18n="p.rel2.btn">立即询价</button></div>
     </div>
     <div class="product-card">
       <div class="img-wrap"><a href="water-tank.html"><img src="../assets/images/water-tank.webp" alt="吹塑蓄水箱" loading="lazy" width="500" height="500"></a></div>
-      <div class="card-body"><h3><a href="water-tank.html" data-i18n="p.rel3.name">吹塑蓄水箱</a></h3><p class="card-specs" data-i18n="p.rel3.specs">50L-500L多容量 · 抗UV耐候 · 食品级HDPE</p><button class="card-btn" onclick="openQuote()" data-i18n="p.rel3.btn">立即询价</button></div>
+      <div class="card-body"><h3><a href="water-tank.html" data-i18n="p.rel3.name">吹塑蓄水箱</a></h3><p class="card-specs" data-i18n="p.rel3.specs">50L-500L多容量 · 抗UV耐候 · 食品级HDPE</p><button class="card-btn" onclick="openQuote(this)" data-i18n="p.rel3.btn">立即询价</button></div>
     </div>
   </div>
 </section>
@@ -148,7 +148,7 @@
 <section class="cta-section reveal">
   <h2 data-i18n="p.cta2.title">需要定制方案？</h2>
   <p class="subtitle" data-i18n="p.cta2.subtitle">支持 OEM/ODM 定制，提供全流程吹塑制品解决方案</p>
-  <button class="btn-primary" onclick="openQuote()" data-i18n="p.cta2.btn">立即咨询 →</button>
+  <button class="btn-primary" onclick="openQuote(this)" data-i18n="p.cta2.btn">立即咨询 →</button>
 </section>
 
 <footer class="site-footer">
@@ -162,17 +162,17 @@
   </div>
 </footer>
 
-<div class="modal-overlay" id="quoteModal">
+<dialog class="modal-overlay" id="quoteModal" aria-labelledby="quote-title">
   <div class="modal-card">
-    <button class="modal-close" onclick="closeQuote()">✕</button>
-    <h2 data-i18n="quote.title">获取免费报价</h2>
+    <button class="modal-close" aria-label="关闭" data-i18n-aria="common.close" onclick="closeQuote()">✕</button>
+    <h2 id="quote-title" data-i18n="quote.title">获取免费报价</h2>
     <p class="modal-sub" data-i18n="quote.subtitle">填写以下表单，我们将在24小时内回复您。</p>
     <form id="quoteForm">
-      <div class="form-group"><label data-i18n="quote.name">您的姓名 *</label><input type="text" name="name" required></div>
-      <div class="form-group"><label data-i18n="quote.email">邮箱地址 *</label><input type="email" name="email" required></div>
-      <div class="form-group"><label data-i18n="quote.company">公司名称（选填）</label><input type="text" name="company"></div>
-      <div class="form-group"><label data-i18n="quote.phone">联系电话（选填）</label><input type="tel" name="phone"></div>
-      <div class="form-group"><label data-i18n="quote.message">留言 / 需求描述</label><textarea name="message"></textarea></div>
+      <div class="form-group"><label for="quote-name" data-i18n="quote.name">您的姓名 *</label><input type="text" id="quote-name" name="name" required></div>
+      <div class="form-group"><label for="quote-email" data-i18n="quote.email">邮箱地址 *</label><input type="email" id="quote-email" name="email" required></div>
+      <div class="form-group"><label for="quote-company" data-i18n="quote.company">公司名称（选填）</label><input type="text" id="quote-company" name="company"></div>
+      <div class="form-group"><label for="quote-phone" data-i18n="quote.phone">联系电话（选填）</label><input type="tel" id="quote-phone" name="phone"></div>
+      <div class="form-group"><label for="quote-message" data-i18n="quote.message">留言 / 需求描述</label><textarea id="quote-message" name="message"></textarea></div>
       <button type="submit" class="form-submit" data-i18n="quote.submit">提交询价 →</button>
     </form>
     <div class="form-success">
@@ -181,25 +181,11 @@
       <p data-i18n="quote.successMsg">您的询价已提交。我们的团队将在24小时内给您发送详细报价。</p>
     </div>
   </div>
-</div>
+</dialog>
 
-<script src="../assets/js/main.js?v=1785254400"></script>
+<script src="../assets/js/main.js?v=20261202"></script>
 <script>
-// Quick JS test
-// Fix: Use event listeners instead of inline onclick (file:// CSP issue)
-document.addEventListener('DOMContentLoaded', function(){
-  document.querySelectorAll('.lang-switcher button').forEach(function(btn){
-    btn.addEventListener('click', function(e){
-      e.preventDefault();
-      e.stopPropagation();
-      var lang = this.getAttribute('data-lang');
-      if (lang) setLang(lang);
-    });
-  });
-});
-</script>
-<script>
-mergeTranslations({
+if (window.mergeTranslations) mergeTranslations({
   zh:{
     'page.title':'吹塑皮划艇 — 双层HDPE户外皮划艇制造 | 永益吹塑',
     'nav.products':'产品展示','nav.hardware':'硬件实力','nav.facility':'关于我们','nav.team':'领导团队','nav.cta':'获取报价',
@@ -234,7 +220,7 @@ mergeTranslations({
     'p.cta2.title':'¿Necesita una Solución Personalizada?','p.cta2.subtitle':'OEM/ODM disponible, soluciones integrales de moldeo por soplado','p.cta2.btn':'Consultar Ahora →'
   }
 });
-setLang(getLang());
+
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[

@@ -10,7 +10,7 @@ const sharedTranslations = {
     'footer.copyright':'© 2026 永益吹塑制品厂. 保留所有权利。','footer.products':'产品展示','footer.hardware':'硬件实力','footer.facility':'关于我们','footer.team':'领导团队',
     'quote.title':'获取免费报价','quote.subtitle':'填写以下表单，我们将在24小时内回复您。','quote.name':'您的姓名 *','quote.email':'邮箱地址 *','quote.company':'公司名称（选填）','quote.phone':'联系电话（选填）','quote.message':'留言 / 需求描述','quote.submit':'提交询价 →','quote.successTitle':'感谢您的询价！','quote.successMsg':'您的询价已提交。我们的团队将在24小时内给您发送详细报价。',
     'p.detail.title':'产品详情','p.spec.title':'规格参数','p.related.title':'相关产品推荐','p.cta2.title':'需要定制方案？','p.cta2.subtitle':'支持 OEM/ODM 定制，提供全流程吹塑制品解决方案','p.cta2.btn':'立即咨询 →','p.cta':'获取免费报价 →',
-    'common.learnMore':'了解更多','common.close':'关闭','common.inquire':'查看详情',
+    'common.learnMore':'了解更多','common.close':'关闭','common.inquire':'立即询价',
     'breadcrumb.home':'首页','breadcrumb.products':'产品展示','breadcrumb.faq':'常见问题','breadcrumb.contact':'联系我们',
     'footer.faq':'常见问题',
     'form.sending':'发送中...',
@@ -21,7 +21,7 @@ const sharedTranslations = {
     'footer.copyright':'© 2026 Yongyi Blow Molding. All rights reserved.','footer.products':'Products','footer.hardware':'Hardware','footer.facility':'About Us','footer.team':'Leadership',
     'quote.title':'Get a Free Quote','quote.subtitle':'Fill out the form below and we\'ll get back to you within 24 hours.','quote.name':'Your Name *','quote.email':'Email Address *','quote.company':'Company (Optional)','quote.phone':'Phone (Optional)','quote.message':'Message / Requirements','quote.submit':'Submit Request →','quote.successTitle':'Thank You!','quote.successMsg':'Your inquiry has been submitted. Our team will get back to you with a detailed quote within 24 hours.',
     'p.detail.title':'Product Details','p.spec.title':'Specifications','p.related.title':'Related Products','p.cta2.title':'Need a Custom Solution?','p.cta2.subtitle':'OEM/ODM customization available, full-process blow molding solutions','p.cta2.btn':'Inquire Now →','p.cta':'Get a Free Quote →',
-    'common.learnMore':'Learn More','common.close':'Close','common.inquire':'View Details',
+    'common.learnMore':'Learn More','common.close':'Close','common.inquire':'Request a Quote',
     'breadcrumb.home':'Home','breadcrumb.products':'Products','breadcrumb.faq':'FAQ','breadcrumb.contact':'Contact Us',
     'footer.faq':'FAQ',
     'form.sending':'Sending...',
@@ -32,7 +32,7 @@ const sharedTranslations = {
     'footer.copyright':'© 2026 Yongyi Blow Molding. Todos los derechos reservados.','footer.products':'Productos','footer.hardware':'Maquinaria','footer.facility':'Sobre Nosotros','footer.team':'Liderazgo',
     'quote.title':'Solicitar Presupuesto Gratis','quote.subtitle':'Complete el formulario y le responderemos en 24 horas.','quote.name':'Su Nombre *','quote.email':'Correo Electrónico *','quote.company':'Empresa (Opcional)','quote.phone':'Teléfono (Opcional)','quote.message':'Mensaje / Requisitos','quote.submit':'Enviar Consulta →','quote.successTitle':'¡Gracias!','quote.successMsg':'Su consulta ha sido enviada. Nuestro equipo le enviará un presupuesto detallado en 24 horas.',
     'p.detail.title':'Detalles del Producto','p.spec.title':'Especificaciones','p.related.title':'Productos Relacionados','p.cta2.title':'¿Necesita una Solución Personalizada?','p.cta2.subtitle':'OEM/ODM disponible, soluciones integrales de moldeo por soplado','p.cta2.btn':'Consultar Ahora →','p.cta':'Obtener Presupuesto Gratis →',
-    'common.learnMore':'Más Información','common.close':'Cerrar','common.inquire':'Ver Detalles',
+    'common.learnMore':'Más Información','common.close':'Cerrar','common.inquire':'Solicitar presupuesto',
     'breadcrumb.home':'Inicio','breadcrumb.products':'Productos','breadcrumb.faq':'FAQ','breadcrumb.contact':'Contacto',
     'footer.faq':'FAQ',
     'form.sending':'Enviando...',
@@ -52,37 +52,97 @@ function mergeTranslations(pageTrans) {
   window._translations = translations; // keep debug ref in sync
 }
 
-/* --- Language: URL path detection (SEO-optimized) --- */
-const LANG_FROM_PATH = (function(){
-  var m = window.location.pathname.match(/^\/(en|zh|es)\//);
-  return m ? m[1] : null;
-})();
+/* --- Language and navigation URLs --- */
+const languagePrefix = /^\/(zh|en|es)(?=\/|$)/;
+const pathLanguage = location.pathname.match(languagePrefix)?.[1];
+const filePreview = location.protocol === 'file:';
 
 function getLang() {
-  // Priority 1: URL path prefix (/en/, /zh/, /es/)
-  if (LANG_FROM_PATH) return LANG_FROM_PATH;
-  // Priority 2: ?hl= query param (legacy redirect support)
-  var urlParams = new URLSearchParams(window.location.search);
-  var hl = urlParams.get('hl');
-  if (hl && ['zh','en','es'].indexOf(hl) !== -1) {
-    // Redirect to path-based URL (SEO canonical)
-    var cleanPath = window.location.pathname;
-    var newPath = '/' + hl + (cleanPath === '/' ? '' : cleanPath);
-    window.location.replace(newPath + window.location.search.replace(/[?&]hl=[^&]*/, '').replace(/^\?$/, ''));
-    return hl;
+  if (pathLanguage) return pathLanguage;
+  const legacy = new URL(location.href).searchParams.get('hl');
+  if (Object.hasOwn(sharedTranslations, legacy)) return legacy;
+  if (!filePreview) return 'zh';
+  try {
+    const saved = localStorage.getItem('blowmold-lang');
+    if (Object.hasOwn(sharedTranslations, saved)) return saved;
+  } catch {
+    // The URL still works when browser storage is unavailable.
   }
-  // Priority 3: localStorage preference
-  var saved = localStorage.getItem('blowmold-lang');
-  if (saved && ['zh','en','es'].indexOf(saved) !== -1) return saved;
-  // Default: Chinese
   return 'zh';
 }
 
+function cleanPagePath(path) {
+  return path.replace(languagePrefix, '')
+    .replace(/\/index(?:\.html|\/)?$/, '/')
+    .replace(/\.html$/, '/').replace(/\/?$/, '/');
+}
+
+function languageURL(lang) {
+  const url = new URL(location.href);
+  if (filePreview) {
+    url.searchParams.set('hl', lang);
+  } else {
+    url.pathname = '/' + lang + cleanPagePath(url.pathname);
+    url.searchParams.delete('hl');
+  }
+  return url;
+}
+
+function initializeLanguage() {
+  const lang = getLang();
+  const legacy = new URL(location.href).searchParams.get('hl');
+  if (!filePreview && Object.hasOwn(sharedTranslations, legacy)) {
+    location.replace(languageURL(lang));
+    return;
+  }
+
+  if (filePreview) {
+    document.querySelectorAll('a[href]').forEach(link => {
+      const url = new URL(link.href);
+      if (url.protocol !== 'file:' || link.getAttribute('href').startsWith('#')) return;
+      if (url.pathname.endsWith('/')) url.pathname += 'index.html';
+      url.searchParams.set('hl', lang);
+      link.href = url.href;
+    });
+  } else {
+    const prefix = pathLanguage ? '/' + pathLanguage : '';
+    document.querySelectorAll('a[href]').forEach(link => {
+      const url = new URL(link.href);
+      if (url.origin !== location.origin || link.getAttribute('href').startsWith('#')) return;
+      const path = cleanPagePath(url.pathname);
+      if (url.hash && path === cleanPagePath(location.pathname)) {
+        const current = new URL(location.href);
+        current.hash = url.hash;
+        link.href = current.href;
+      } else {
+        link.href = prefix + path + url.search + url.hash;
+      }
+    });
+
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical && pathLanguage) {
+      const url = new URL(canonical.href);
+      url.pathname = prefix + cleanPagePath(url.pathname);
+      canonical.href = url.href;
+      const ogURL = document.querySelector('meta[property="og:url"]');
+      if (ogURL) ogURL.content = url.href;
+    }
+  }
+  setLang(lang);
+}
+
 function setLang(lang) {
-  localStorage.setItem('blowmold-lang', lang);
+  if (filePreview) {
+    try {
+      localStorage.setItem('blowmold-lang', lang);
+    } catch {
+      // The file preview can still use its language query parameter.
+    }
+  }
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang === 'es' ? 'es' : 'en';
   document.querySelectorAll('.lang-switcher button').forEach(function(btn) {
     btn.classList.toggle('active', btn.dataset.lang === lang);
+    btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang));
   });
   var dict = translations[lang];
   if (!dict) return;
@@ -119,52 +179,75 @@ function setLang(lang) {
 }
 
 /* --- Navigation --- */
-var nav = document.getElementById('nav');
-var hamburger = document.getElementById('hamburger');
-var mobileMenu = document.getElementById('mobileMenu');
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+const modal = document.getElementById('quoteModal');
+let quoteTrigger;
 
-if (hamburger && mobileMenu) {
-  hamburger.addEventListener('click', function() {
-    hamburger.classList.toggle('open');
-    mobileMenu.classList.toggle('open');
-    document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
-  });
+function setMenuOpen(open) {
+  mobileMenu.inert = !open;
+  mobileMenu.classList.toggle('open', open);
+  hamburger.classList.toggle('open', open);
+  hamburger.closest('nav').classList.toggle('menu-open', open);
+  hamburger.setAttribute('aria-expanded', String(open));
+  document.body.style.overflow = open || modal.open ? 'hidden' : '';
+}
 
-  mobileMenu.addEventListener('click', function(e) {
-    if (e.target === mobileMenu) {
-      hamburger.classList.remove('open');
-      mobileMenu.classList.remove('open');
-      document.body.style.overflow = '';
+hamburger.addEventListener('click', () => {
+  const open = mobileMenu.inert;
+  setMenuOpen(open);
+  if (open) mobileMenu.querySelector('a').focus();
+});
+
+mobileMenu.addEventListener('click', event => {
+  if (event.target === mobileMenu) {
+    setMenuOpen(false);
+    hamburger.focus();
+  } else if (event.target.closest('a[href]')) {
+    setMenuOpen(false);
+  }
+});
+
+document.addEventListener('keydown', event => {
+  if (mobileMenu.inert) return;
+  if (event.key === 'Escape') {
+    setMenuOpen(false);
+    hamburger.focus();
+  } else if (event.key === 'Tab') {
+    const buttons = mobileMenu.querySelectorAll('button');
+    const last = buttons[buttons.length - 1];
+    if (event.shiftKey && document.activeElement === hamburger) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      hamburger.focus();
     }
-  });
+  }
+});
 
-  document.querySelectorAll('.mobile-menu-panel a, .mobile-menu-panel .nav-cta').forEach(function(link) {
-    link.addEventListener('click', function() {
-      hamburger.classList.remove('open');
-      mobileMenu.classList.remove('open');
-      document.body.style.overflow = '';
+window.matchMedia('(max-width: 768px)').addEventListener('change', () => {
+  if (!mobileMenu.inert) setMenuOpen(false);
+});
+
+/* --- Scroll Reveal --- */
+function initializeReveal() {
+  if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.remove('reveal-pending');
+        observer.unobserve(entry.target);
+      }
     });
   });
-
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
-      hamburger.classList.remove('open');
-      mobileMenu.classList.remove('open');
-      document.body.style.overflow = '';
+  document.querySelectorAll('.reveal, .reveal-img').forEach(section => {
+    if (section.getBoundingClientRect().top >= window.innerHeight) {
+      observer.observe(section);
+      section.classList.add('reveal-pending');
     }
   });
 }
-
-/* --- Scroll Reveal --- */
-var revealObserver = new IntersectionObserver(function(entries) {
-  entries.forEach(function(entry) {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-    }
-  });
-}, { threshold: 0.1, rootMargin: '-40px 0px' });
-
-document.querySelectorAll('.reveal, .reveal-img').forEach(function(el) { revealObserver.observe(el); });
 
 /* --- Counter Animation --- */
 function animateCounter(el, target, duration) {
@@ -181,59 +264,63 @@ function animateCounter(el, target, duration) {
   requestAnimationFrame(update);
 }
 
-var counterObserver = new IntersectionObserver(function(entries) {
-  entries.forEach(function(entry) {
-    if (entry.isIntersecting) {
-      entry.target.querySelectorAll('[data-count]').forEach(function(el) {
-        var target = parseInt(el.dataset.count, 10);
-        animateCounter(el, target, 2000);
-      });
-      counterObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.5 });
-
-var statsSection = document.querySelector('.stats-section');
-if (statsSection) counterObserver.observe(statsSection);
+const statsSection = document.querySelector('.stats-section');
+if (statsSection) {
+  const counters = statsSection.querySelectorAll('[data-count]');
+  if (window.IntersectionObserver) {
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        counters.forEach(el => animateCounter(el, Number(el.dataset.count), 2000));
+        observer.disconnect();
+      }
+    }, { threshold: 0.5 });
+    observer.observe(statsSection);
+  } else {
+    counters.forEach(el => { el.textContent = el.dataset.count; });
+  }
+}
 
 /* --- Quote Modal --- */
-function openQuote() {
-  var modal = document.getElementById('quoteModal');
-  if (modal) {
-    modal.classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
+function openQuote(trigger) {
+  if (modal.open) return;
+  quoteTrigger = mobileMenu.contains(trigger) ? hamburger : trigger;
+  if (!mobileMenu.inert) setMenuOpen(false);
+  modal.showModal();
+  document.body.style.overflow = 'hidden';
+  modal.querySelector('[name="name"]').focus();
 }
 
 function closeQuote() {
-  var modal = document.getElementById('quoteModal');
-  if (modal) {
-    modal.classList.remove('open');
-    document.body.style.overflow = '';
-    // Reset form
-    var form = modal.querySelector('form');
-    var success = modal.querySelector('.form-success');
-    if (form && success) {
-      form.style.display = 'block';
-      success.style.display = 'none';
-      form.reset();
-    }
-  }
+  if (!modal.open) return;
+  modal.close();
+  document.body.style.overflow = '';
+  modal.querySelector('form').reset();
+  const visibleTrigger = quoteTrigger?.getClientRects().length ? quoteTrigger :
+    (hamburger.getClientRects().length ? hamburger : document.querySelector('.nav-right .nav-cta'));
+  visibleTrigger.focus();
 }
 
-document.addEventListener('DOMContentLoaded', function() {
-  // Close modal on overlay click
-  var modal = document.getElementById('quoteModal');
-  if (modal) {
-    modal.addEventListener('click', function(e) {
-      if (e.target === modal) closeQuote();
-    });
+modal.addEventListener('click', event => {
+  if (event.target === modal) closeQuote();
+});
+modal.addEventListener('cancel', event => {
+  event.preventDefault();
+  closeQuote();
+});
+modal.addEventListener('keydown', event => {
+  if (event.key !== 'Tab') return;
+  const first = modal.querySelector('.modal-close');
+  const last = modal.querySelector('[type="submit"]');
+  if (event.shiftKey && document.activeElement === first) {
+    event.preventDefault();
+    last.focus();
+  } else if (!event.shiftKey && document.activeElement === last) {
+    event.preventDefault();
+    first.focus();
   }
-  // Close on Escape
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape' && modal && modal.classList.contains('open')) closeQuote();
-  });
+});
 
+document.addEventListener('DOMContentLoaded', function() {
   // Configure form for traditional submission (web3forms redirects to thank-you)
   var quoteForm = document.getElementById('quoteForm');
   if (quoteForm) {
@@ -248,14 +335,14 @@ document.addEventListener('DOMContentLoaded', function() {
     if (!quoteForm.querySelector('[name=redirect]')) {
       var rd = document.createElement('input');
       rd.type = 'hidden'; rd.name = 'redirect';
-      rd.value = window.location.origin + '/thank-you/';
+      rd.value = window.location.origin + (pathLanguage ? '/' + pathLanguage : '') + '/thank-you/';
       quoteForm.appendChild(rd);
     }
   }
 
   // Initialize language
-  var lang = getLang();
-  setLang(lang);
+  initializeLanguage();
+  initializeReveal();
 
   // Factory Carousel (only on index.html)
   var carousel = document.getElementById('factoryCarousel');
@@ -288,19 +375,12 @@ document.addEventListener('DOMContentLoaded', function() {
 
 });
 
-// Bind language switcher buttons — attaches event listeners
-(function bindLangButtons(){
-  var buttons = document.querySelectorAll('.lang-switcher button');
-  for (var i = 0; i < buttons.length; i++) {
-    (function(btn) {
-      btn.addEventListener('click', function(e) {
-        e.preventDefault();
-        var lang = btn.getAttribute('data-lang');
-        if (lang) setLang(lang);
-      });
-    })(buttons[i]);
-  }
-})();
+document.querySelectorAll('.lang-switcher button').forEach(button => {
+  button.addEventListener('click', () => {
+    const url = languageURL(button.dataset.lang);
+    if (url.href !== location.href) location.assign(url);
+  });
+});
 
 /* ============================================================
    AURORA BACKGROUND — 创建极光光斑 + 鼠标坐标写入 CSS 变量

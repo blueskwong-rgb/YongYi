@@ -34,7 +34,7 @@
 <link rel="alternate" hreflang="es" href="https://yy-hz.com/es/team/">
 <link rel="alternate" hreflang="x-default" href="https://yy-hz.com/team/">
 
-<link rel="stylesheet" href="assets/css/main.css?v=1785254400">
+<link rel="stylesheet" href="assets/css/main.css?v=20261202">
 </head>
 <body>
 
@@ -49,18 +49,18 @@
         <li><a href="team.html" class="active" data-i18n="nav.team">领导团队</a></li>
         <li><a href="contact-us/index.html" data-i18n="nav.contact">联系我们</a></li>
       </ul>
-      <button class="nav-cta" onclick="openQuote()" data-i18n="nav.cta">获取报价</button>
+      <button class="nav-cta" onclick="openQuote(this)" data-i18n="nav.cta">获取报价</button>
       <div class="lang-switcher">
-        <button onclick="setLang('zh')" data-lang="zh">中文</button>
-        <button onclick="setLang('en')" data-lang="en" class="active">EN</button>
-        <button onclick="setLang('es')" data-lang="es">ES</button>
+        <button data-lang="zh">中文</button>
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="es">ES</button>
       </div>
     </div>
-    <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="hamburger" id="hamburger" aria-label="菜单" data-i18n-aria="a11y.menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
-<div class="mobile-menu-overlay" id="mobileMenu">
+<div class="mobile-menu-overlay" id="mobileMenu" inert>
   <div class="mobile-menu-panel">
     <ul class="nav-links">
       <li><a href="index.html" data-i18n="nav.facility">关于我们</a></li>
@@ -69,11 +69,11 @@
       <li><a href="team.html" class="active" data-i18n="nav.team">领导团队</a></li>
         <li><a href="contact-us/index.html" data-i18n="nav.contact">联系我们</a></li>
     </ul>
-    <button class="nav-cta" onclick="openQuote()" data-i18n="nav.cta">获取报价</button>
+    <button class="nav-cta" onclick="openQuote(this)" data-i18n="nav.cta">获取报价</button>
     <div class="lang-switcher">
-      <button onclick="setLang('zh')" data-lang="zh">中文</button>
-      <button onclick="setLang('en')" data-lang="en" class="active">EN</button>
-      <button onclick="setLang('es')" data-lang="es">ES</button>
+      <button data-lang="zh">中文</button>
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
     </div>
   </div>
 </div>
@@ -101,7 +101,7 @@
           <span class="tag" data-i18n="cto.tag4">智能制造</span>
           <span class="tag" data-i18n="cto.tag5">研发创新</span>
         </div>
-        <a href="#" onclick="openQuote();return false" class="team-contact" data-i18n="cto.contact">技术咨询 →</a>
+        <a href="#" onclick="openQuote(this);return false" class="team-contact" data-i18n="cto.contact">技术咨询 →</a>
       </div>
     </div>
     <div class="team-card">
@@ -117,7 +117,7 @@
           <span class="tag" data-i18n="cfo.tag4">贸易结算</span>
           <span class="tag" data-i18n="cfo.tag5">风险合规</span>
         </div>
-        <a href="#" onclick="openQuote();return false" class="team-contact" data-i18n="cfo.contact">商务咨询 →</a>
+        <a href="#" onclick="openQuote(this);return false" class="team-contact" data-i18n="cfo.contact">商务咨询 →</a>
       </div>
     </div>
     <div class="team-card">
@@ -133,7 +133,7 @@
           <span class="tag" data-i18n="cmo.tag4">展会营销</span>
           <span class="tag" data-i18n="cmo.tag5">数字营销</span>
         </div>
-        <a href="#" onclick="openQuote();return false" class="team-contact" data-i18n="cmo.contact">市场咨询 →</a>
+        <a href="#" onclick="openQuote(this);return false" class="team-contact" data-i18n="cmo.contact">市场咨询 →</a>
       </div>
     </div>
   </div>
@@ -158,17 +158,17 @@
   </div>
 </footer>
 
-<div class="modal-overlay" id="quoteModal">
+<dialog class="modal-overlay" id="quoteModal" aria-labelledby="quote-title">
   <div class="modal-card">
-    <button class="modal-close" onclick="closeQuote()">✕</button>
-    <h2 data-i18n="quote.title">获取免费报价</h2>
+    <button class="modal-close" aria-label="关闭" data-i18n-aria="common.close" onclick="closeQuote()">✕</button>
+    <h2 id="quote-title" data-i18n="quote.title">获取免费报价</h2>
     <p class="modal-sub" data-i18n="quote.subtitle">填写以下表单，我们将在24小时内回复您。</p>
     <form id="quoteForm">
-      <div class="form-group"><label data-i18n="quote.name">您的姓名 *</label><input type="text" name="name" required></div>
-      <div class="form-group"><label data-i18n="quote.email">邮箱地址 *</label><input type="email" name="email" required></div>
-      <div class="form-group"><label data-i18n="quote.company">公司名称（选填）</label><input type="text" name="company"></div>
-      <div class="form-group"><label data-i18n="quote.phone">联系电话（选填）</label><input type="tel" name="phone"></div>
-      <div class="form-group"><label data-i18n="quote.message">留言 / 需求描述</label><textarea name="message"></textarea></div>
+      <div class="form-group"><label for="quote-name" data-i18n="quote.name">您的姓名 *</label><input type="text" id="quote-name" name="name" required></div>
+      <div class="form-group"><label for="quote-email" data-i18n="quote.email">邮箱地址 *</label><input type="email" id="quote-email" name="email" required></div>
+      <div class="form-group"><label for="quote-company" data-i18n="quote.company">公司名称（选填）</label><input type="text" id="quote-company" name="company"></div>
+      <div class="form-group"><label for="quote-phone" data-i18n="quote.phone">联系电话（选填）</label><input type="tel" id="quote-phone" name="phone"></div>
+      <div class="form-group"><label for="quote-message" data-i18n="quote.message">留言 / 需求描述</label><textarea id="quote-message" name="message"></textarea></div>
       <button type="submit" class="form-submit" data-i18n="quote.submit">提交询价 →</button>
     </form>
     <div class="form-success">
@@ -177,11 +177,11 @@
       <p data-i18n="quote.successMsg">您的询价已提交。我们的团队将在24小时内给您发送详细报价。</p>
     </div>
   </div>
-</div>
+</dialog>
 
-<script src="assets/js/main.js?v=1785254400"></script>
+<script src="assets/js/main.js?v=20261202"></script>
 <script>
-mergeTranslations({
+if (window.mergeTranslations) mergeTranslations({
   zh: {
     'page.title':'永益吹塑 — 领导团队',
     'hero.badge':'核心领导','hero.title':'永益的核心力量','hero.subtitle':'技术、财务、市场三位一体，由三位资深领导者引领公司前行',
@@ -216,7 +216,7 @@ mergeTranslations({
     'mission.quote':'La tecnología construye calidad, las finanzas aseguran estabilidad, los mercados expanden horizontes','mission.author':'Yongyi Technology · Valores Centrales',
   }
 });
-setLang(getLang());
+
 </script>
 <!-- JSON-LD: BreadcrumbList + Person List -->
 <script type="application/ld+json">
